@@ -1,5 +1,5 @@
 Welcome to the Algorithm wiki!
-1. 基本算法
+1. [基本算法](Basic_Algorithms)
 2. 图算法
 3. 数据结构
 4. 搜索
